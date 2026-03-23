@@ -80,6 +80,17 @@ Seeing as there seems to be a lot of interest in tinkering with autoresearch on 
 
 I think these would be the reasonable hyperparameters to play with. Ask your favorite coding agent for help and copy paste them this guide, as well as the full source code.
 
+## RunPod
+
+For a low-friction single-GPU cloud setup on an RTX A6000, see [RUNPOD.md](RUNPOD.md). The helper scripts live in `scripts/` and are intended to be run from a fresh clone of this repo or a fork on the pod:
+
+```bash
+git clone <your-repo-url>
+cd autoresearch
+bash scripts/runpod_a6000_setup.sh
+bash scripts/runpod_a6000_start_experiment.sh mar16-a6000
+```
+
 ## Notable forks
 
 - [miolini/autoresearch-macos](https://github.com/miolini/autoresearch-macos) (MacOS)

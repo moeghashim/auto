@@ -18,6 +18,7 @@ AGENTS.md
 
 # Experimental code/artifacts
 dev/
+/autoresearch/
 
 # Results file
 results.tsv
